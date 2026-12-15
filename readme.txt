@@ -1,5 +1,5 @@
 === AJSB Woo Bulk Product Editor ===
-Contributors: ajs
+Contributors: Shuddha Enterprise
 Tags: woocommerce, bulk edit, product editor, spreadsheet, csv import
 Requires at least: 6.5
 Tested up to: 7.2
